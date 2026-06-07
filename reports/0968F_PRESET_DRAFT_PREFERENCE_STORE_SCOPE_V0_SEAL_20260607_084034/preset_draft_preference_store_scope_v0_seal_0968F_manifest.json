@@ -1,0 +1,26 @@
+{
+  "stage_id": "0968F_PRESET_DRAFT_PREFERENCE_STORE_SCOPE_V0_SEAL",
+  "final_status": "SEALED",
+  "zip_file": "preset_draft_preference_store_scope_v0_seal_0968F_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/preset_draft_preference_store_scope_v0_seal_0968F.md",
+    "docs/foundation/preset_draft_preference_store_scope_v0_seal_0968F.json",
+    "docs/foundation/preset_draft_preference_store_record_schema_0968B.json",
+    "samples/preset_draft_preference_store_0968C/classroom_design_default_preset_private_preference_0968C.json",
+    "samples/preset_draft_preference_store_0968C/invalid_admin_publish_attempt_without_gate_0968C.json",
+    "samples/preset_draft_preference_store_0968C/lesson_prep_default_preset_private_preference_0968C.json",
+    "samples/preset_draft_preference_store_0968C/semester_planning_default_preset_private_preference_0968C.json",
+    "outputs/preset_draft_preference_store_0968D/store_scope_readonly_preview_0968D.json",
+    "outputs/preset_draft_preference_store_0968D/store_record_preview_0968D.json",
+    "outputs/preset_draft_preference_store_0968E/store_scope_smoke_0968E.json",
+    "outputs/preset_draft_preference_store_0968F/store_scope_v0_seal_0968F.json",
+    "scripts/validate_preset_draft_preference_store_scope_v0_seal_0968F.py",
+    "reports/0968F_PRESET_DRAFT_PREFERENCE_STORE_SCOPE_V0_SEAL_20260607_084034/preset_draft_preference_store_scope_v0_seal_0968F_result.json",
+    "reports/0968F_PRESET_DRAFT_PREFERENCE_STORE_SCOPE_V0_SEAL_20260607_084034/preset_draft_preference_store_scope_v0_seal_0968F_checklist.json",
+    "reports/0968F_PRESET_DRAFT_PREFERENCE_STORE_SCOPE_V0_SEAL_20260607_084034/preset_draft_preference_store_scope_v0_seal_0968F_report.md",
+    "reports/0968F_PRESET_DRAFT_PREFERENCE_STORE_SCOPE_V0_SEAL_20260607_084034/preset_draft_preference_store_scope_v0_seal_0968F_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true
+}

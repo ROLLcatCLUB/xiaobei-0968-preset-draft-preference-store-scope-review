@@ -1,0 +1,22 @@
+{
+  "stage_id": "0968C_PRESET_DRAFT_PREFERENCE_STORE_DRY_RUN_FIXTURE_CONTRACT",
+  "final_status": "CONTRACT_PASS",
+  "zip_file": "preset_draft_preference_store_dry_run_fixture_contract_0968C_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/preset_draft_preference_store_dry_run_fixture_contract_0968C.md",
+    "docs/foundation/preset_draft_preference_store_dry_run_fixture_contract_0968C.json",
+    "docs/foundation/preset_draft_preference_store_record_schema_0968B.json",
+    "samples/preset_draft_preference_store_0968C/classroom_design_default_preset_private_preference_0968C.json",
+    "samples/preset_draft_preference_store_0968C/invalid_admin_publish_attempt_without_gate_0968C.json",
+    "samples/preset_draft_preference_store_0968C/lesson_prep_default_preset_private_preference_0968C.json",
+    "samples/preset_draft_preference_store_0968C/semester_planning_default_preset_private_preference_0968C.json",
+    "scripts/validate_preset_draft_preference_store_dry_run_fixture_contract_0968C.py",
+    "reports/0968C_PRESET_DRAFT_PREFERENCE_STORE_DRY_RUN_FIXTURE_CONTRACT_20260607_084034/preset_draft_preference_store_dry_run_fixture_contract_0968C_result.json",
+    "reports/0968C_PRESET_DRAFT_PREFERENCE_STORE_DRY_RUN_FIXTURE_CONTRACT_20260607_084034/preset_draft_preference_store_dry_run_fixture_contract_0968C_checklist.json",
+    "reports/0968C_PRESET_DRAFT_PREFERENCE_STORE_DRY_RUN_FIXTURE_CONTRACT_20260607_084034/preset_draft_preference_store_dry_run_fixture_contract_0968C_report.md",
+    "reports/0968C_PRESET_DRAFT_PREFERENCE_STORE_DRY_RUN_FIXTURE_CONTRACT_20260607_084034/preset_draft_preference_store_dry_run_fixture_contract_0968C_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true
+}

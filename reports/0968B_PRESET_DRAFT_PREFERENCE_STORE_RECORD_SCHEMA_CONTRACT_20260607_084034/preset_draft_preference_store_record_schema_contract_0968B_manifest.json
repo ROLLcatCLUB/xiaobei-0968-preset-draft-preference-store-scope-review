@@ -1,0 +1,18 @@
+{
+  "stage_id": "0968B_PRESET_DRAFT_PREFERENCE_STORE_RECORD_SCHEMA_CONTRACT",
+  "final_status": "CONTRACT_PASS",
+  "zip_file": "preset_draft_preference_store_record_schema_contract_0968B_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/preset_draft_preference_store_record_schema_contract_0968B.md",
+    "docs/foundation/preset_draft_preference_store_record_schema_contract_0968B.json",
+    "docs/foundation/preset_draft_preference_store_record_schema_0968B.json",
+    "scripts/validate_preset_draft_preference_store_record_schema_contract_0968B.py",
+    "reports/0968B_PRESET_DRAFT_PREFERENCE_STORE_RECORD_SCHEMA_CONTRACT_20260607_084034/preset_draft_preference_store_record_schema_contract_0968B_result.json",
+    "reports/0968B_PRESET_DRAFT_PREFERENCE_STORE_RECORD_SCHEMA_CONTRACT_20260607_084034/preset_draft_preference_store_record_schema_contract_0968B_checklist.json",
+    "reports/0968B_PRESET_DRAFT_PREFERENCE_STORE_RECORD_SCHEMA_CONTRACT_20260607_084034/preset_draft_preference_store_record_schema_contract_0968B_report.md",
+    "reports/0968B_PRESET_DRAFT_PREFERENCE_STORE_RECORD_SCHEMA_CONTRACT_20260607_084034/preset_draft_preference_store_record_schema_contract_0968B_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true
+}
